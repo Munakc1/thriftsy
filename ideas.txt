@@ -1,0 +1,179 @@
+Thirfty is a marketplace for second-hand clothes where:
+Sellers list their clothes.
+
+
+Buyers buy them.
+
+
+If clothes don’t sell for too long, the seller can choose to donate instead of keeping them listed.
+
+
+The admin handles receiving those donations and passing them on to charities or people in need.
+🎯 Core Pages
+🏠 1️⃣ Home Page
+Highlights: How it works (Buy/Sell/Donate)
+
+
+Featured products
+
+
+CTAs: Shop Now, Become a Seller, Donate
+
+
+
+🛍️ 2️⃣ Shop / Browse Products
+Filters: Category, Size, Condition, etc.
+
+
+Sorting
+
+
+Add to Cart / Wishlist
+
+
+
+📄 3️⃣ Product Details Page
+Images, description, condition, time listed.
+
+
+Show “Time Left” before donation option appears.
+
+
+Add to Cart
+
+
+
+🛒 4️⃣ Cart & Checkout Page
+Same flow: review, shipping, payment.
+
+
+
+👤 5️⃣ Buyer Account Dashboard
+Order history
+
+
+Saved items
+
+
+Wishlist
+
+
+Address book
+
+
+
+🧵 6️⃣ Seller Dashboard (Important!)
+Add New Product: Upload photos, details, price.
+
+
+Listed Products: Shows each item’s status.
+
+
+Time on Market: Countdown or Days Left.
+
+
+If time expires → seller sees “Donate Instead” option.
+
+
+Sales History: What they sold, earnings.
+
+
+Donation Status: If donated, status: Received by Admin, Donated to XYZ.
+
+
+
+📦 7️⃣ Donation Page (For Sellers)
+How donation works: seller triggers it → admin receives → clothes given to partner charities.
+
+
+FAQs about condition, process.
+
+
+Donation status tracking.
+
+
+
+🏢 8️⃣ Admin Dashboard
+Manage Listings: approve/reject.
+
+
+Track time on listings.
+
+
+Handle donation requests:
+
+
+Mark as Received
+
+
+Mark as Donated
+
+
+Generate receipts if needed.
+
+
+Manage Buyers & Sellers.
+
+
+
+📝 9️⃣ About Us
+Mission: sustainability, circular fashion, social impact.
+
+
+Your story!
+
+
+
+📞 10️⃣ Contact Us
+Contact form, email, location if needed.
+
+
+
+❓ 11️⃣ FAQs
+How to buy, sell, donate, returns.
+
+
+
+📜 12️⃣ Policies
+Terms, Privacy, Refund/Return Policy.
+
+
+
+🔄 Key Flow (How It Works)
+1️⃣ Seller lists clothes
+ → Sets price → Item goes live for X days (e.g., 60 days).
+2️⃣ Buyer browses & buys
+ → Normal checkout.
+3️⃣ If unsold after X days
+ → Seller sees option:
+Relist
+
+
+Lower Price
+
+
+Donate
+
+
+4️⃣ If Donate chosen
+ → Admin notified → Seller ships item or admin arranges pickup → Admin confirms receipt → Admin donates to charity → Status updated in seller dashboard.
+
+💡 Optional Additions
+✅ Seller Verification: Build trust.
+ ✅ Donation Receipts: For goodwill or tax.
+ ✅ Impact Page: Show total clothes donated, impact stories.
+ ✅ Notifications: Remind sellers when time is almost up.
+
+📌 Key Tip
+Design the seller dashboard carefully — it’s the heart of this model. Sellers should clearly see:
+Which items are selling,
+
+
+Which are near expiry,
+
+
+Options for action.
+
+
+
+Also, we will include bargaining option.
