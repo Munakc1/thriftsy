@@ -1,1 +1,1 @@
-# thriftby.
+# thriftsy.
