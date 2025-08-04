@@ -55,6 +55,8 @@ Order history
 Saved items
 
 
+
+
 Wishlist
 
 
@@ -177,3 +179,18 @@ Options for action.
 
 
 Also, we will include bargaining option.
+
+
+
+Summary of Typical Flow
+/public: Static assets
+
+/src/app: Pages & routing (your website’s views)
+
+/src/components: UI building blocks
+
+/src/context: Global state management (cart, user)
+
+/src/lib: API calls & helper functions
+
+/src/styles: CSS and styling
