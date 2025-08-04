@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Separator } from "@/components/ui/separator";
@@ -94,7 +94,7 @@ export const Footer = () => {
               {quickLinks.map((link) => (
                 <li key={link.href}>
                   <Link 
-                    to={link.href}
+                    href={link.href}
                     className="text-muted-foreground hover:text-thrift-green transition-colors text-sm"
                   >
                     {link.label}
@@ -111,7 +111,7 @@ export const Footer = () => {
               {customerService.map((link) => (
                 <li key={link.href}>
                   <Link 
-                    to={link.href}
+                    href={link.href}
                     className="text-muted-foreground hover:text-thrift-green transition-colors text-sm"
                   >
                     {link.label}
@@ -149,7 +149,7 @@ export const Footer = () => {
               {legal.map((link) => (
                 <Link 
                   key={link.href}
-                  to={link.href}
+                  href={link.href}
                   className="hover:text-thrift-green transition-colors"
                 >
                   {link.label}

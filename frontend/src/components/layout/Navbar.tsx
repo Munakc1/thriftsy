@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
@@ -13,6 +13,7 @@ import {
   Leaf
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+
 
 export const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -31,7 +32,7 @@ export const Navbar = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 group">
+          <Link href="" className="flex items-center space-x-2 group">
             <img 
               src="/lovable-uploads/2dc2d8e5-d78f-4af2-9b57-656947d223dd.png" 
               alt="ThriftSy Logo" 
@@ -55,7 +56,7 @@ export const Navbar = () => {
             {navLinks.map((link) => (
               <Link
                 key={link.href}
-                to={link.href}
+                href={link.href}
                 className="text-foreground hover:text-thrift-green transition-colors font-medium"
               >
                 {link.label}
@@ -114,7 +115,7 @@ export const Navbar = () => {
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
-                  to={link.href}
+                  href={link.href}
                   className="block px-4 py-2 text-foreground hover:bg-thrift-cream hover:text-thrift-green transition-colors rounded-md"
                   onClick={() => setIsMenuOpen(false)}
                 >
