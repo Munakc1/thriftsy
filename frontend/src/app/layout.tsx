@@ -1,30 +1,26 @@
-import "./globals.css";
-import { Inter } from "next/font/google";
-import { ReactNode } from "react";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import { ClientToaster } from "@/components/ui/client-toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import QueryProvider from "@/components/QueryProvider";
+import type { Metadata } from 'next'
+import './globals.css'
+// Option 1: Use a relative path if the file exists at src/components/providers.tsx
+import { Providers } from '../components/providers'
 
-const inter = Inter({ subsets: ["latin"] });
+// Option 2: If you want to use the '@' alias, ensure your tsconfig.json and next.config.js
+export const metadata: Metadata = {
+  title: 'thrift-nepal-frontend',
+  description: 'Lovable Generated Project',
+}
 
-export const metadata = {
-  title: "Thriftsy",
-  description: "Eco-friendly thrifting platform",
-};
-
-export default function RootLayout({ children }: { children: ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
   return (
     <html lang="en">
-      <body className={inter.className}>
-        <QueryProvider>
-          <TooltipProvider>
-            <ClientToaster />
-            <Sonner />
-            {children}
-          </TooltipProvider>
-        </QueryProvider>
+      <body>
+        <Providers>
+          {children}
+        </Providers>
       </body>
     </html>
-  );
+  )
 }
