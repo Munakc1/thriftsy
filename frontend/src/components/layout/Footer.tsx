@@ -168,3 +168,4 @@ export const Footer = () => {
     </footer>
   );
 };
+ //convert this code to next.js material ui typescript taiwndcss color theme shoud be same folder code content shoud be same 
